@@ -1,0 +1,28 @@
+উইন্ডো = 5.0s, ন্যূনতম প্যাকেট = 3
+মোট উইন্ডো: 10083, ডিভাইস (MAC): 21
+holdout (অচেনা-টেস্ট): ['84:f3:eb:0d:7f:2e', '70:ee:50:6b:a8:1a', '1c:fe:2b:98:16:dd']
+
+ডিভাইস অনুযায়ী উইন্ডো (train/val/test):
+split                                               test  train  val
+device_mac        device_name                                       
+00:02:75:f6:e3:cb Smart Board  BT                      3     15    4
+1c:fe:2b:98:16:dd Amazon Alexa Eco Dot 1 BT          338   1019  338
+3c:18:a0:41:c3:a0 Netatmo Weather Station BT1         11     36   11
+3c:f8:62:d4:99:eb smart_plug_software                 14     45   14
+3e:f8:62:d4:99:eb attacksplug                          0      2    0
+40:4c:ca:f7:d5:48 attacksplug                          0      2    0
+40:4c:ca:f9:83:fc smart_plug_software                 19     62   19
+50:02:91:c9:4b:b5 dec_8_sentry                       179    557  181
+68:57:2d:56:ac:47 Atomic Coffee maker BT             110    335  110
+70:ee:50:6b:a8:1a Netatmo Weather Station BT1        114    347  114
+84:f3:eb:0d:7f:2e att_sent_uprint_15_1                55    179   56
+9c:8e:cd:1d:ab:9f AMCREST WIFI CAMERA BT             172    521  172
+9c:9c:1f:0c:88:68 att_sent_uprint_15_1                 7     35    9
+a0:d0:dc:c4:08:ff Breast_cancer_detector               0      2    0
+ac:f1:08:4e:00:82 LG SMART TV BT                     520   1566  521
+b0:c5:54:59:2e:99 Surveillance_Camera                  0      3    0
+b8:27:eb:82:05:a1 uprint 30min                        67    204   67
+b8:27:eb:d7:50:f4 att_sent_uprint_dec_15_2           247    756  248
+b8:5f:98:d0:76:e6 Amazon plug BT                      23     74   23
+c4:dd:57:13:07:c6 Gosund Bulb BT                     110    335  111
+dc:a6:32:dc:27:d5 baby_activity_monitoring_records     0      1    0

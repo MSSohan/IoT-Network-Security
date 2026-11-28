@@ -1,0 +1,156 @@
+{
+  "summary": {
+    "lgbm_acc": {
+      "mean": 0.9782293178519593,
+      "std": 0.0
+    },
+    "lgbm_macro_f1": {
+      "mean": 0.9752367063562483,
+      "std": 0.0
+    },
+    "rf_acc": {
+      "mean": 0.9320270924044509,
+      "std": 0.0009050937074925149
+    },
+    "rf_macro_f1": {
+      "mean": 0.9498095227100022,
+      "std": 0.0013188505655910784
+    },
+    "enc_knn_acc": {
+      "mean": 0.9061441702951137,
+      "std": 0.004161744202729855
+    },
+    "enc_knn_macro_f1": {
+      "mean": 0.9330425315775738,
+      "std": 0.0031036603467734735
+    },
+    "maha_auroc": {
+      "mean": 0.8448374002177067,
+      "std": 0.003020161295269347
+    },
+    "maha_known_accept": {
+      "mean": 0.9462989840348331,
+      "std": 0.004703004860963605
+    },
+    "maha_unknown_detect": {
+      "mean": 0.3123697916666666,
+      "std": 0.043265233448430876
+    },
+    "lgbm_maxprob_auroc": {
+      "mean": 0.8502554086538462,
+      "std": 0.0
+    },
+    "maha_unknown_detect_per_device.1c:fe:2b:98:16:dd": {
+      "mean": 0.34847590953785645,
+      "std": 0.04112996698160576
+    },
+    "maha_unknown_detect_per_device.84:f3:eb:0d:7f:2e": {
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "maha_unknown_detect_per_device.70:ee:50:6b:a8:1a": {
+      "mean": 0.36347826086956525,
+      "std": 0.14536051265368252
+    },
+    "autoencoder.b8:27:eb:d7:50:f4.normal_test": {
+      "mean": 146.0,
+      "std": 0.0
+    },
+    "autoencoder.b8:27:eb:d7:50:f4.attack": {
+      "mean": 509.0,
+      "std": 0.0
+    },
+    "autoencoder.b8:27:eb:d7:50:f4.auroc": {
+      "mean": 0.8222945878300186,
+      "std": 0.006941849452751187
+    },
+    "autoencoder.b8:27:eb:d7:50:f4.attack_detect": {
+      "mean": 0.6404715127701376,
+      "std": 0.002778415643169164
+    },
+    "autoencoder.b8:27:eb:d7:50:f4.false_alarm": {
+      "mean": 0.19863013698630136,
+      "std": 0.036672096813262584
+    }
+  },
+  "runs": [
+    {
+      "lgbm_acc": 0.9782293178519593,
+      "lgbm_macro_f1": 0.9752367063562483,
+      "rf_acc": 0.9310595065312046,
+      "rf_macro_f1": 0.9487379309214847,
+      "enc_knn_acc": 0.9114658925979681,
+      "enc_knn_macro_f1": 0.9361783355346881,
+      "maha_auroc": 0.8487688792634251,
+      "maha_known_accept": 0.9506531204644412,
+      "maha_unknown_detect": 0.318359375,
+      "lgbm_maxprob_auroc": 0.8502554086538462,
+      "maha_unknown_detect_per_device": {
+        "1c:fe:2b:98:16:dd": 0.3958702064896755,
+        "84:f3:eb:0d:7f:2e": 0.0,
+        "70:ee:50:6b:a8:1a": 0.25043478260869567
+      },
+      "autoencoder": {
+        "b8:27:eb:d7:50:f4": {
+          "normal_test": 146,
+          "attack": 509,
+          "auroc": 0.812592512850876,
+          "attack_detect": 0.6444007858546169,
+          "false_alarm": 0.23972602739726026
+        }
+      }
+    },
+    {
+      "lgbm_acc": 0.9782293178519593,
+      "lgbm_macro_f1": 0.9752367063562483,
+      "rf_acc": 0.9332365747460087,
+      "rf_macro_f1": 0.9516673694734132,
+      "enc_knn_acc": 0.9013062409288825,
+      "enc_knn_macro_f1": 0.9341343497871398,
+      "maha_auroc": 0.8414260930696662,
+      "maha_known_accept": 0.9397677793904209,
+      "maha_unknown_detect": 0.362109375,
+      "lgbm_maxprob_auroc": 0.8502554086538462,
+      "maha_unknown_detect_per_device": {
+        "1c:fe:2b:98:16:dd": 0.35398230088495575,
+        "84:f3:eb:0d:7f:2e": 0.0,
+        "70:ee:50:6b:a8:1a": 0.568695652173913
+      },
+      "autoencoder": {
+        "b8:27:eb:d7:50:f4": {
+          "normal_test": 146,
+          "attack": 509,
+          "auroc": 0.8258470813036575,
+          "attack_detect": 0.6385068762278978,
+          "false_alarm": 0.2054794520547945
+        }
+      }
+    },
+    {
+      "lgbm_acc": 0.9782293178519593,
+      "lgbm_macro_f1": 0.9752367063562483,
+      "rf_acc": 0.9317851959361393,
+      "rf_macro_f1": 0.9490232677351087,
+      "enc_knn_acc": 0.9056603773584906,
+      "enc_knn_macro_f1": 0.9288149094108933,
+      "maha_auroc": 0.844317228320029,
+      "maha_known_accept": 0.9484760522496372,
+      "maha_unknown_detect": 0.256640625,
+      "lgbm_maxprob_auroc": 0.8502554086538462,
+      "maha_unknown_detect_per_device": {
+        "1c:fe:2b:98:16:dd": 0.29557522123893804,
+        "84:f3:eb:0d:7f:2e": 0.0,
+        "70:ee:50:6b:a8:1a": 0.271304347826087
+      },
+      "autoencoder": {
+        "b8:27:eb:d7:50:f4": {
+          "normal_test": 146,
+          "attack": 509,
+          "auroc": 0.8284441693355223,
+          "attack_detect": 0.6385068762278978,
+          "false_alarm": 0.1506849315068493
+        }
+      }
+    }
+  ]
+}
