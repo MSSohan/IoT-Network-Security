@@ -6,7 +6,6 @@ Steps C01-C03: Train and test models using the dataset.
        + kNN Identify devices using kNN
        + Mahalanobis distance                  : Detect unknown devices (tested using holdout devices)
   C03  Autoencoder                           : Learn normal traffic and detect attack captures
-
 Output (in the output/ folder):
   results.json, results.md, embeddings_dataset.csv, embedding_tsne.png
 
