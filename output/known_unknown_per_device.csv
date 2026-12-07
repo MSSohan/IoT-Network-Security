@@ -1,0 +1,20 @@
+truth,device_mac,device_name,sim,decision
+known,3c:18:a0:41:c3:a0,Netatmo Weather Station BT1,99.95855,known
+known,3c:f8:62:d4:99:eb,smart_plug_software,99.92102,known
+known,40:4c:ca:f9:83:fc,smart_plug_software,99.450264,known
+known,50:02:91:c9:4b:b5,dec_8_sentry,99.79799,known
+known,68:57:2d:56:ac:47,Atomic Coffee maker BT,99.182465,known
+known,9c:8e:cd:1d:ab:9f,AMCREST WIFI CAMERA BT,93.86725,known
+known,9c:9c:1f:0c:88:68,att_sent_uprint_15_1,99.665634,known
+known,ac:f1:08:4e:00:82,LG SMART TV BT,98.87938,known
+known,b8:27:eb:82:05:a1,uprint 30min,99.860725,known
+known,b8:27:eb:d7:50:f4,att_sent_uprint_dec_15_2,99.744225,known
+known,b8:5f:98:d0:76:e6,Amazon plug BT,99.96852,known
+known,c4:dd:57:13:07:c6,Gosund Bulb BT,99.74654,known
+unknown,00:02:75:f6:e3:cb,Smart Board  BT,94.39503,known
+unknown,1c:fe:2b:98:16:dd,Amazon Alexa Eco Dot 1 BT,93.65243,known
+unknown,70:ee:50:6b:a8:1a,Netatmo Weather Station BT1,82.62856,known
+unknown,84:f3:eb:0d:7f:2e,att_sent_uprint_15_1,99.80702,known
+unknown,a0:d0:dc:c4:08:ff,Breast_cancer_detector,84.71757,known
+unknown,b0:c5:54:59:2e:99,Surveillance_Camera,87.31278,known
+unknown,dc:a6:32:dc:27:d5,baby_activity_monitoring_records,63.494293,unknown

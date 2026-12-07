@@ -1,0 +1,243 @@
+{
+ "ietf-mud:mud": {
+  "mud-version": 1,
+  "mud-url": "https://vendor.example/mud/from-ipv4-amazonalexaecodot1bt.json",
+  "last-update": "2026-12-07T18:33:44Z",
+  "cache-validity": 48,
+  "is-supported": true,
+  "systeminfo": "Amazon Alexa Eco Dot 1 BT (synthetic demo profile)",
+  "mfg-name": "Demo Vendor",
+  "model-name": "Amazon Alexa Eco Dot 1 BT",
+  "mud-signature": "https://vendor.example/mud/from-ipv4-amazonalexaecodot1bt.p7s",
+  "from-device-policy": {
+   "access-lists": {
+    "access-list": [
+     {
+      "name": "from-ipv4-amazonalexaecodot1bt"
+     }
+    ]
+   }
+  }
+ },
+ "ietf-access-control-list:acls": {
+  "acl": [
+   {
+    "name": "from-ipv4-amazonalexaecodot1bt",
+    "type": "ipv4-acl-type",
+    "aces": {
+     "ace": [
+      {
+       "name": "ace0-frdev",
+       "matches": {
+        "ipv4": {
+         "protocol": 1
+        }
+       },
+       "actions": {
+        "forwarding": "accept"
+       }
+      },
+      {
+       "name": "ace1-frdev",
+       "matches": {
+        "ipv4": {
+         "protocol": 2
+        }
+       },
+       "actions": {
+        "forwarding": "accept"
+       }
+      },
+      {
+       "name": "ace2-frdev",
+       "matches": {
+        "ipv4": {
+         "protocol": 6
+        },
+        "tcp": {
+         "destination-port": {
+          "operator": "gte",
+          "port": 10000
+         }
+        }
+       },
+       "actions": {
+        "forwarding": "accept"
+       }
+      },
+      {
+       "name": "ace3-frdev",
+       "matches": {
+        "ipv4": {
+         "protocol": 6
+        },
+        "tcp": {
+         "destination-port": {
+          "operator": "eq",
+          "port": 80
+         }
+        }
+       },
+       "actions": {
+        "forwarding": "accept"
+       }
+      },
+      {
+       "name": "ace4-frdev",
+       "matches": {
+        "ipv4": {
+         "protocol": 6
+        },
+        "tcp": {
+         "destination-port": {
+          "operator": "eq",
+          "port": 443
+         }
+        }
+       },
+       "actions": {
+        "forwarding": "accept"
+       }
+      },
+      {
+       "name": "ace5-frdev",
+       "matches": {
+        "ipv4": {
+         "protocol": 6
+        },
+        "tcp": {
+         "destination-port": {
+          "operator": "eq",
+          "port": 4070
+         }
+        }
+       },
+       "actions": {
+        "forwarding": "accept"
+       }
+      },
+      {
+       "name": "ace6-frdev",
+       "matches": {
+        "ipv4": {
+         "protocol": 17
+        },
+        "udp": {
+         "destination-port": {
+          "operator": "gte",
+          "port": 10000
+         }
+        }
+       },
+       "actions": {
+        "forwarding": "accept"
+       }
+      },
+      {
+       "name": "ace7-frdev",
+       "matches": {
+        "ipv4": {
+         "protocol": 17
+        },
+        "udp": {
+         "destination-port": {
+          "operator": "eq",
+          "port": 53
+         }
+        }
+       },
+       "actions": {
+        "forwarding": "accept"
+       }
+      },
+      {
+       "name": "ace8-frdev",
+       "matches": {
+        "ipv4": {
+         "protocol": 17
+        },
+        "udp": {
+         "destination-port": {
+          "operator": "eq",
+          "port": 123
+         }
+        }
+       },
+       "actions": {
+        "forwarding": "accept"
+       }
+      },
+      {
+       "name": "ace9-frdev",
+       "matches": {
+        "ipv4": {
+         "protocol": 17
+        },
+        "udp": {
+         "destination-port": {
+          "operator": "eq",
+          "port": 1900
+         }
+        }
+       },
+       "actions": {
+        "forwarding": "accept"
+       }
+      },
+      {
+       "name": "ace10-frdev",
+       "matches": {
+        "ipv4": {
+         "protocol": 17
+        },
+        "udp": {
+         "destination-port": {
+          "operator": "eq",
+          "port": 1982
+         }
+        }
+       },
+       "actions": {
+        "forwarding": "accept"
+       }
+      },
+      {
+       "name": "ace11-frdev",
+       "matches": {
+        "ipv4": {
+         "protocol": 17
+        },
+        "udp": {
+         "destination-port": {
+          "operator": "eq",
+          "port": 5353
+         }
+        }
+       },
+       "actions": {
+        "forwarding": "accept"
+       }
+      },
+      {
+       "name": "ace12-frdev",
+       "matches": {
+        "ipv4": {
+         "protocol": 17
+        },
+        "udp": {
+         "destination-port": {
+          "operator": "eq",
+          "port": 9999
+         }
+        }
+       },
+       "actions": {
+        "forwarding": "accept"
+       }
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

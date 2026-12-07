@@ -1,0 +1,136 @@
+{
+ "ietf-mud:mud": {
+  "mud-version": 1,
+  "mud-url": "https://vendor.example/mud/from-ipv4-smartplugsoftware.json",
+  "last-update": "2026-12-05T04:48:52Z",
+  "cache-validity": 48,
+  "is-supported": true,
+  "systeminfo": "smart_plug_software (synthetic demo profile)",
+  "mfg-name": "Demo Vendor",
+  "model-name": "smart_plug_software",
+  "mud-signature": "https://vendor.example/mud/from-ipv4-smartplugsoftware.p7s",
+  "from-device-policy": {
+   "access-lists": {
+    "access-list": [
+     {
+      "name": "from-ipv4-smartplugsoftware"
+     }
+    ]
+   }
+  }
+ },
+ "ietf-access-control-list:acls": {
+  "acl": [
+   {
+    "name": "from-ipv4-smartplugsoftware",
+    "type": "ipv4-acl-type",
+    "aces": {
+     "ace": [
+      {
+       "name": "ace0-frdev",
+       "matches": {
+        "ipv4": {
+         "protocol": 6
+        },
+        "tcp": {
+         "destination-port": {
+          "operator": "gte",
+          "port": 10000
+         }
+        }
+       },
+       "actions": {
+        "forwarding": "accept"
+       }
+      },
+      {
+       "name": "ace1-frdev",
+       "matches": {
+        "ipv4": {
+         "protocol": 6
+        },
+        "tcp": {
+         "destination-port": {
+          "operator": "eq",
+          "port": 80
+         }
+        }
+       },
+       "actions": {
+        "forwarding": "accept"
+       }
+      },
+      {
+       "name": "ace2-frdev",
+       "matches": {
+        "ipv4": {
+         "protocol": 6
+        },
+        "tcp": {
+         "destination-port": {
+          "operator": "eq",
+          "port": 8883
+         }
+        }
+       },
+       "actions": {
+        "forwarding": "accept"
+       }
+      },
+      {
+       "name": "ace3-frdev",
+       "matches": {
+        "ipv4": {
+         "protocol": 17
+        },
+        "udp": {
+         "destination-port": {
+          "operator": "eq",
+          "port": 53
+         }
+        }
+       },
+       "actions": {
+        "forwarding": "accept"
+       }
+      },
+      {
+       "name": "ace4-frdev",
+       "matches": {
+        "ipv4": {
+         "protocol": 17
+        },
+        "udp": {
+         "destination-port": {
+          "operator": "eq",
+          "port": 67
+         }
+        }
+       },
+       "actions": {
+        "forwarding": "accept"
+       }
+      },
+      {
+       "name": "ace5-frdev",
+       "matches": {
+        "ipv4": {
+         "protocol": 17
+        },
+        "udp": {
+         "destination-port": {
+          "operator": "eq",
+          "port": 123
+         }
+        }
+       },
+       "actions": {
+        "forwarding": "accept"
+       }
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

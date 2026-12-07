@@ -1,0 +1,266 @@
+{
+ "ietf-mud:mud": {
+  "mud-version": 1,
+  "mud-url": "https://vendor.example/mud/from-ipv4-amcrestwificamerabt.json",
+  "last-update": "2026-12-05T04:48:52Z",
+  "cache-validity": 48,
+  "is-supported": true,
+  "systeminfo": "AMCREST WIFI CAMERA BT (synthetic demo profile)",
+  "mfg-name": "Demo Vendor",
+  "model-name": "AMCREST WIFI CAMERA BT",
+  "mud-signature": "https://vendor.example/mud/from-ipv4-amcrestwificamerabt.p7s",
+  "from-device-policy": {
+   "access-lists": {
+    "access-list": [
+     {
+      "name": "from-ipv4-amcrestwificamerabt"
+     }
+    ]
+   }
+  }
+ },
+ "ietf-access-control-list:acls": {
+  "acl": [
+   {
+    "name": "from-ipv4-amcrestwificamerabt",
+    "type": "ipv4-acl-type",
+    "aces": {
+     "ace": [
+      {
+       "name": "ace0-frdev",
+       "matches": {
+        "ipv4": {
+         "protocol": 1
+        }
+       },
+       "actions": {
+        "forwarding": "accept"
+       }
+      },
+      {
+       "name": "ace1-frdev",
+       "matches": {
+        "ipv4": {
+         "protocol": 6
+        },
+        "tcp": {
+         "destination-port": {
+          "operator": "gte",
+          "port": 10000
+         }
+        }
+       },
+       "actions": {
+        "forwarding": "accept"
+       }
+      },
+      {
+       "name": "ace2-frdev",
+       "matches": {
+        "ipv4": {
+         "protocol": 6
+        },
+        "tcp": {
+         "destination-port": {
+          "operator": "eq",
+          "port": 53
+         }
+        }
+       },
+       "actions": {
+        "forwarding": "accept"
+       }
+      },
+      {
+       "name": "ace3-frdev",
+       "matches": {
+        "ipv4": {
+         "protocol": 17
+        },
+        "udp": {
+         "destination-port": {
+          "operator": "gte",
+          "port": 10000
+         }
+        }
+       },
+       "actions": {
+        "forwarding": "accept"
+       }
+      },
+      {
+       "name": "ace4-frdev",
+       "matches": {
+        "ipv4": {
+         "protocol": 17
+        },
+        "udp": {
+         "destination-port": {
+          "operator": "eq",
+          "port": 53
+         }
+        }
+       },
+       "actions": {
+        "forwarding": "accept"
+       }
+      },
+      {
+       "name": "ace5-frdev",
+       "matches": {
+        "ipv4": {
+         "protocol": 17
+        },
+        "udp": {
+         "destination-port": {
+          "operator": "eq",
+          "port": 5353
+         }
+        }
+       },
+       "actions": {
+        "forwarding": "accept"
+       }
+      },
+      {
+       "name": "ace6-frdev",
+       "matches": {
+        "ipv4": {
+         "protocol": 17
+        },
+        "udp": {
+         "destination-port": {
+          "operator": "eq",
+          "port": 8800
+         }
+        }
+       },
+       "actions": {
+        "forwarding": "accept"
+       }
+      },
+      {
+       "name": "ace7-frdev",
+       "matches": {
+        "ipv4": {
+         "protocol": 17
+        },
+        "udp": {
+         "destination-port": {
+          "operator": "eq",
+          "port": 8802
+         }
+        }
+       },
+       "actions": {
+        "forwarding": "accept"
+       }
+      },
+      {
+       "name": "ace8-frdev",
+       "matches": {
+        "ipv4": {
+         "protocol": 17
+        },
+        "udp": {
+         "destination-port": {
+          "operator": "eq",
+          "port": 8810
+         }
+        }
+       },
+       "actions": {
+        "forwarding": "accept"
+       }
+      },
+      {
+       "name": "ace9-frdev",
+       "matches": {
+        "ipv4": {
+         "protocol": 17
+        },
+        "udp": {
+         "destination-port": {
+          "operator": "eq",
+          "port": 8811
+         }
+        }
+       },
+       "actions": {
+        "forwarding": "accept"
+       }
+      },
+      {
+       "name": "ace10-frdev",
+       "matches": {
+        "ipv4": {
+         "protocol": 17
+        },
+        "udp": {
+         "destination-port": {
+          "operator": "eq",
+          "port": 8812
+         }
+        }
+       },
+       "actions": {
+        "forwarding": "accept"
+       }
+      },
+      {
+       "name": "ace11-frdev",
+       "matches": {
+        "ipv4": {
+         "protocol": 17
+        },
+        "udp": {
+         "destination-port": {
+          "operator": "eq",
+          "port": 8813
+         }
+        }
+       },
+       "actions": {
+        "forwarding": "accept"
+       }
+      },
+      {
+       "name": "ace12-frdev",
+       "matches": {
+        "ipv4": {
+         "protocol": 17
+        },
+        "udp": {
+         "destination-port": {
+          "operator": "eq",
+          "port": 8814
+         }
+        }
+       },
+       "actions": {
+        "forwarding": "accept"
+       }
+      },
+      {
+       "name": "ace13-frdev",
+       "matches": {
+        "ipv4": {
+         "protocol": 17
+        },
+        "udp": {
+         "destination-port": {
+          "operator": "eq",
+          "port": 8815
+         }
+        }
+       },
+       "actions": {
+        "forwarding": "accept"
+       }
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

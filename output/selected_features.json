@@ -1,0 +1,17 @@
+{
+  "selected": [
+    "win_mean",
+    "win_std",
+    "bytes_mean",
+    "iat_min",
+    "bytes_max",
+    "ttl_mean",
+    "bytes_std",
+    "bytes_min",
+    "frac_small_pkt",
+    "frac_port_mqtt",
+    "frac_tcp",
+    "bytes_sum"
+  ],
+  "k": 12
+}

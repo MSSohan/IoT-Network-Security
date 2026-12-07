@@ -1,0 +1,68 @@
+{
+ "ietf-mud:mud": {
+  "mud-version": 1,
+  "mud-url": "https://vendor.example/mud/from-ipv4-netatmoweatherstatio.json",
+  "last-update": "2026-12-05T04:48:52Z",
+  "cache-validity": 48,
+  "is-supported": true,
+  "systeminfo": "Netatmo Weather Station BT1 (synthetic demo profile)",
+  "mfg-name": "Demo Vendor",
+  "model-name": "Netatmo Weather Station BT1",
+  "mud-signature": "https://vendor.example/mud/from-ipv4-netatmoweatherstatio.p7s",
+  "from-device-policy": {
+   "access-lists": {
+    "access-list": [
+     {
+      "name": "from-ipv4-netatmoweatherstatio"
+     }
+    ]
+   }
+  }
+ },
+ "ietf-access-control-list:acls": {
+  "acl": [
+   {
+    "name": "from-ipv4-netatmoweatherstatio",
+    "type": "ipv4-acl-type",
+    "aces": {
+     "ace": [
+      {
+       "name": "ace0-frdev",
+       "matches": {
+        "ipv4": {
+         "protocol": 6
+        },
+        "tcp": {
+         "destination-port": {
+          "operator": "gte",
+          "port": 10000
+         }
+        }
+       },
+       "actions": {
+        "forwarding": "accept"
+       }
+      },
+      {
+       "name": "ace1-frdev",
+       "matches": {
+        "ipv4": {
+         "protocol": 17
+        },
+        "udp": {
+         "destination-port": {
+          "operator": "eq",
+          "port": 5353
+         }
+        }
+       },
+       "actions": {
+        "forwarding": "accept"
+       }
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

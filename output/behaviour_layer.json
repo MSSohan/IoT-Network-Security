@@ -1,0 +1,953 @@
+{
+  "features": [
+    "win_mean",
+    "win_std",
+    "bytes_mean",
+    "iat_min",
+    "bytes_max",
+    "ttl_mean",
+    "bytes_std",
+    "bytes_min",
+    "frac_small_pkt",
+    "frac_port_mqtt",
+    "frac_tcp",
+    "bytes_sum"
+  ],
+  "type_rules": [
+    [
+      "uprint",
+      "uprint"
+    ],
+    [
+      "sentry",
+      "sentry"
+    ],
+    [
+      "plug",
+      "smart_plug"
+    ],
+    [
+      "camera",
+      "camera"
+    ],
+    [
+      "tv",
+      "smart_tv"
+    ],
+    [
+      "alexa",
+      "voice_assistant"
+    ],
+    [
+      "netatmo",
+      "weather_station"
+    ],
+    [
+      "coffee",
+      "coffee_maker"
+    ],
+    [
+      "bulb",
+      "smart_bulb"
+    ]
+  ],
+  "summary": {
+    "step7|camera|n_train": {
+      "mean": 521.0,
+      "std": 0.0
+    },
+    "step7|camera|false_alarm": {
+      "mean": 0.18023255813953487,
+      "std": 0.008222171874262182
+    },
+    "step7|camera|impersonation_auroc": {
+      "mean": 0.8294969612222086,
+      "std": 0.03380907958141118
+    },
+    "step7|camera|impersonation_detect": {
+      "mean": 0.5407666861257053,
+      "std": 0.07048954522712532
+    },
+    "step7|coffee_maker|n_train": {
+      "mean": 335.0,
+      "std": 0.0
+    },
+    "step7|coffee_maker|false_alarm": {
+      "mean": 0.048484848484848485,
+      "std": 0.011338355717496789
+    },
+    "step7|coffee_maker|impersonation_auroc": {
+      "mean": 0.9982552283397353,
+      "std": 0.0004155021096926636
+    },
+    "step7|coffee_maker|impersonation_detect": {
+      "mean": 1.0,
+      "std": 0.0
+    },
+    "step7|sentry|n_train": {
+      "mean": 557.0,
+      "std": 0.0
+    },
+    "step7|sentry|false_alarm": {
+      "mean": 0.037243947858473,
+      "std": 0.006967704630863951
+    },
+    "step7|sentry|impersonation_auroc": {
+      "mean": 0.9835382187088619,
+      "std": 0.0013988106106683626
+    },
+    "step7|sentry|impersonation_detect": {
+      "mean": 0.9693239546697928,
+      "std": 0.000552643048993009
+    },
+    "step7|smart_bulb|n_train": {
+      "mean": 335.0,
+      "std": 0.0
+    },
+    "step7|smart_bulb|false_alarm": {
+      "mean": 0.06060606060606061,
+      "std": 0.034283965148438664
+    },
+    "step7|smart_bulb|impersonation_auroc": {
+      "mean": 1.0,
+      "std": 0.0
+    },
+    "step7|smart_bulb|impersonation_detect": {
+      "mean": 1.0,
+      "std": 0.0
+    },
+    "step7|smart_plug|n_train": {
+      "mean": 181.0,
+      "std": 0.0
+    },
+    "step7|smart_plug|false_alarm": {
+      "mean": 0.017857142857142856,
+      "std": 0.0
+    },
+    "step7|smart_plug|impersonation_auroc": {
+      "mean": 0.9768348564138614,
+      "std": 0.005915482812784876
+    },
+    "step7|smart_plug|impersonation_detect": {
+      "mean": 0.6586477127756515,
+      "std": 0.03556330419441117
+    },
+    "step7|smart_tv|n_train": {
+      "mean": 1566.0,
+      "std": 0.0
+    },
+    "step7|smart_tv|false_alarm": {
+      "mean": 0.0782051282051282,
+      "std": 0.008928454023835972
+    },
+    "step7|smart_tv|impersonation_auroc": {
+      "mean": 0.953641401333709,
+      "std": 0.005619966369578144
+    },
+    "step7|smart_tv|impersonation_detect": {
+      "mean": 0.8405372405372405,
+      "std": 0.05374292043013765
+    },
+    "step7|uprint|n_train": {
+      "mean": 867.0,
+      "std": 0.0
+    },
+    "step7|uprint|false_alarm": {
+      "mean": 0.15272727272727274,
+      "std": 0.0029690784761008298
+    },
+    "step7|uprint|impersonation_auroc": {
+      "mean": 0.9447182382834556,
+      "std": 0.002582524512817617
+    },
+    "step7|uprint|impersonation_detect": {
+      "mean": 0.8991718426501034,
+      "std": 0.0033767094058592107
+    },
+    "step7|uprint|attack_auroc": {
+      "mean": 0.814131094838364,
+      "std": 0.020925772129417517
+    },
+    "step7|uprint|attack_detect_all": {
+      "mean": 0.5160445317616241,
+      "std": 0.00883479866616373
+    },
+    "step7|uprint|attack_detect_test": {
+      "mean": 0.504950495049505,
+      "std": 0.014002114478941547
+    },
+    "step7|uprint|n_attack_all": {
+      "mean": 509.0,
+      "std": 0.0
+    },
+    "step7|uprint|n_attack_test": {
+      "mean": 101.0,
+      "std": 0.0
+    },
+    "step7|voice_assistant|n_train": {
+      "mean": 1019.0,
+      "std": 0.0
+    },
+    "step7|voice_assistant|false_alarm": {
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "step7|voice_assistant|impersonation_auroc": {
+      "mean": 0.9963414587500908,
+      "std": 0.0001528614942460414
+    },
+    "step7|voice_assistant|impersonation_detect": {
+      "mean": 0.22602887308769662,
+      "std": 0.008113842009809418
+    },
+    "step7|weather_station|n_train": {
+      "mean": 383.0,
+      "std": 0.0
+    },
+    "step7|weather_station|false_alarm": {
+      "mean": 0.013333333333333334,
+      "std": 0.0037712361663282535
+    },
+    "step7|weather_station|impersonation_auroc": {
+      "mean": 0.9743469696969697,
+      "std": 0.0034681735440811124
+    },
+    "step7|weather_station|impersonation_detect": {
+      "mean": 0.9035984848484849,
+      "std": 0.019375657220998682
+    },
+    "step8|all_normal|attack_detect": {
+      "mean": 0.9702970297029703,
+      "std": 0.0
+    },
+    "step8|all_normal|false_alarm_same_type": {
+      "mean": 0.08727272727272728,
+      "std": 0.0
+    },
+    "step8|all_normal|false_alarm_other_types": {
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "step8|all_normal|auroc_same_type": {
+      "mean": 0.986930693069307,
+      "std": 0.0
+    },
+    "step8|all_normal|precision": {
+      "mean": 0.8032786885245903,
+      "std": 1.1102230246251565e-16
+    },
+    "step8|all_normal|recall": {
+      "mean": 0.9702970297029703,
+      "std": 0.0
+    },
+    "step8|all_normal|f1": {
+      "mean": 0.8789237668161435,
+      "std": 0.0
+    },
+    "step8|all_normal|n_train_normal": {
+      "mean": 5764.0,
+      "std": 0.0
+    },
+    "step8|all_normal|n_train_attack": {
+      "mean": 307.0,
+      "std": 0.0
+    },
+    "step8|all_normal|n_test_attack": {
+      "mean": 101.0,
+      "std": 0.0
+    },
+    "step8|attack_type_normal_only|attack_detect": {
+      "mean": 0.9603960396039604,
+      "std": 0.0
+    },
+    "step8|attack_type_normal_only|false_alarm_same_type": {
+      "mean": 0.04363636363636364,
+      "std": 0.0
+    },
+    "step8|attack_type_normal_only|false_alarm_other_types": {
+      "mean": 0.04844720496894409,
+      "std": 6.938893903907228e-18
+    },
+    "step8|attack_type_normal_only|auroc_same_type": {
+      "mean": 0.9852745274527454,
+      "std": 0.0
+    },
+    "step8|attack_type_normal_only|precision": {
+      "mean": 0.889908256880734,
+      "std": 1.1102230246251565e-16
+    },
+    "step8|attack_type_normal_only|recall": {
+      "mean": 0.9603960396039604,
+      "std": 0.0
+    },
+    "step8|attack_type_normal_only|f1": {
+      "mean": 0.9238095238095237,
+      "std": 1.1102230246251565e-16
+    },
+    "step8|attack_type_normal_only|n_train_normal": {
+      "mean": 867.0,
+      "std": 0.0
+    },
+    "step8|attack_type_normal_only|n_train_attack": {
+      "mean": 307.0,
+      "std": 0.0
+    },
+    "step8|attack_type_normal_only|n_test_attack": {
+      "mean": 101.0,
+      "std": 0.0
+    },
+    "step9|attack_test|ae": {
+      "mean": 0.504950495049505,
+      "std": 0.014002114478941547
+    },
+    "step9|attack_test|clf": {
+      "mean": 0.9702970297029703,
+      "std": 0.0
+    },
+    "step9|attack_test|or": {
+      "mean": 0.9702970297029703,
+      "std": 0.0
+    },
+    "step9|attack_test|n": {
+      "mean": 101.0,
+      "std": 0.0
+    },
+    "step9|normal_same_type_false_alarm|ae": {
+      "mean": 0.15272727272727274,
+      "std": 0.0029690784761008298
+    },
+    "step9|normal_same_type_false_alarm|clf": {
+      "mean": 0.08727272727272728,
+      "std": 0.0
+    },
+    "step9|normal_same_type_false_alarm|or": {
+      "mean": 0.21212121212121213,
+      "std": 0.004535342286998711
+    },
+    "step9|normal_all_types_false_alarm|ae": {
+      "mean": 0.07161803713527852,
+      "std": 0.0021657734242114743
+    },
+    "step9|normal_all_types_false_alarm|clf": {
+      "mean": 0.01273209549071618,
+      "std": 0.0
+    },
+    "step9|normal_all_types_false_alarm|or": {
+      "mean": 0.08028293545534924,
+      "std": 0.0019532026555591983
+    },
+    "step9|false_alarm_by_type|camera|ae": {
+      "mean": 0.18023255813953487,
+      "std": 0.008222171874262182
+    },
+    "step9|false_alarm_by_type|camera|clf": {
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "step9|false_alarm_by_type|camera|or": {
+      "mean": 0.18023255813953487,
+      "std": 0.008222171874262182
+    },
+    "step9|false_alarm_by_type|coffee_maker|ae": {
+      "mean": 0.048484848484848485,
+      "std": 0.011338355717496789
+    },
+    "step9|false_alarm_by_type|coffee_maker|clf": {
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "step9|false_alarm_by_type|coffee_maker|or": {
+      "mean": 0.048484848484848485,
+      "std": 0.011338355717496789
+    },
+    "step9|false_alarm_by_type|sentry|ae": {
+      "mean": 0.037243947858473,
+      "std": 0.006967704630863951
+    },
+    "step9|false_alarm_by_type|sentry|clf": {
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "step9|false_alarm_by_type|sentry|or": {
+      "mean": 0.037243947858473,
+      "std": 0.006967704630863951
+    },
+    "step9|false_alarm_by_type|smart_bulb|ae": {
+      "mean": 0.06060606060606061,
+      "std": 0.034283965148438664
+    },
+    "step9|false_alarm_by_type|smart_bulb|clf": {
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "step9|false_alarm_by_type|smart_bulb|or": {
+      "mean": 0.06060606060606061,
+      "std": 0.034283965148438664
+    },
+    "step9|false_alarm_by_type|smart_plug|ae": {
+      "mean": 0.017857142857142856,
+      "std": 0.0
+    },
+    "step9|false_alarm_by_type|smart_plug|clf": {
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "step9|false_alarm_by_type|smart_plug|or": {
+      "mean": 0.017857142857142856,
+      "std": 0.0
+    },
+    "step9|false_alarm_by_type|smart_tv|ae": {
+      "mean": 0.0782051282051282,
+      "std": 0.008928454023835972
+    },
+    "step9|false_alarm_by_type|smart_tv|clf": {
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "step9|false_alarm_by_type|smart_tv|or": {
+      "mean": 0.0782051282051282,
+      "std": 0.008928454023835972
+    },
+    "step9|false_alarm_by_type|uprint|ae": {
+      "mean": 0.15272727272727274,
+      "std": 0.0029690784761008298
+    },
+    "step9|false_alarm_by_type|uprint|clf": {
+      "mean": 0.08727272727272728,
+      "std": 0.0
+    },
+    "step9|false_alarm_by_type|uprint|or": {
+      "mean": 0.21212121212121213,
+      "std": 0.004535342286998711
+    },
+    "step9|false_alarm_by_type|voice_assistant|ae": {
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "step9|false_alarm_by_type|voice_assistant|clf": {
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "step9|false_alarm_by_type|voice_assistant|or": {
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "step9|false_alarm_by_type|weather_station|ae": {
+      "mean": 0.013333333333333334,
+      "std": 0.0037712361663282535
+    },
+    "step9|false_alarm_by_type|weather_station|clf": {
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "step9|false_alarm_by_type|weather_station|or": {
+      "mean": 0.013333333333333334,
+      "std": 0.0037712361663282535
+    }
+  },
+  "runs": [
+    {
+      "step7": {
+        "camera": {
+          "n_train": 521,
+          "false_alarm": 0.1744186046511628,
+          "impersonation_auroc": 0.8223740479778439,
+          "impersonation_detect": 0.5516637478108581
+        },
+        "coffee_maker": {
+          "n_train": 335,
+          "false_alarm": 0.06363636363636363,
+          "impersonation_auroc": 0.9978950064020486,
+          "impersonation_detect": 1.0
+        },
+        "sentry": {
+          "n_train": 557,
+          "false_alarm": 0.027932960893854747,
+          "impersonation_auroc": 0.9815635908754511,
+          "impersonation_detect": 0.9689331770222743
+        },
+        "smart_bulb": {
+          "n_train": 335,
+          "false_alarm": 0.10909090909090909,
+          "impersonation_auroc": 1.0,
+          "impersonation_detect": 1.0
+        },
+        "smart_plug": {
+          "n_train": 181,
+          "false_alarm": 0.017857142857142856,
+          "impersonation_auroc": 0.969538389439975,
+          "impersonation_detect": 0.7074904319300164
+        },
+        "smart_tv": {
+          "n_train": 1566,
+          "false_alarm": 0.06923076923076923,
+          "impersonation_auroc": 0.958850380388842,
+          "impersonation_detect": 0.7648351648351648
+        },
+        "uprint": {
+          "n_train": 867,
+          "false_alarm": 0.15272727272727274,
+          "impersonation_auroc": 0.9465251270468661,
+          "impersonation_detect": 0.8981366459627329,
+          "attack_auroc": 0.7870119664225754,
+          "attack_detect_all": 0.5049115913555993,
+          "attack_detect_test": 0.48514851485148514,
+          "n_attack_all": 509,
+          "n_attack_test": 101
+        },
+        "voice_assistant": {
+          "n_train": 1019,
+          "false_alarm": 0.0,
+          "impersonation_auroc": 0.9964829809939451,
+          "impersonation_detect": 0.23270846800258566
+        },
+        "weather_station": {
+          "n_train": 383,
+          "false_alarm": 0.016,
+          "impersonation_auroc": 0.9694681818181818,
+          "impersonation_detect": 0.9215909090909091
+        }
+      },
+      "step8": {
+        "all_normal": {
+          "attack_detect": 0.9702970297029703,
+          "false_alarm_same_type": 0.08727272727272728,
+          "false_alarm_other_types": 0.0,
+          "auroc_same_type": 0.986930693069307,
+          "precision": 0.8032786885245902,
+          "recall": 0.9702970297029703,
+          "f1": 0.8789237668161435,
+          "n_train_normal": 5764,
+          "n_train_attack": 307,
+          "n_test_attack": 101
+        },
+        "attack_type_normal_only": {
+          "attack_detect": 0.9603960396039604,
+          "false_alarm_same_type": 0.04363636363636364,
+          "false_alarm_other_types": 0.0484472049689441,
+          "auroc_same_type": 0.9852745274527454,
+          "precision": 0.8899082568807339,
+          "recall": 0.9603960396039604,
+          "f1": 0.9238095238095239,
+          "n_train_normal": 867,
+          "n_train_attack": 307,
+          "n_test_attack": 101
+        }
+      },
+      "step9": {
+        "attack_test": {
+          "ae": 0.48514851485148514,
+          "clf": 0.9702970297029703,
+          "or": 0.9702970297029703,
+          "n": 101
+        },
+        "normal_same_type_false_alarm": {
+          "ae": 0.15272727272727274,
+          "clf": 0.08727272727272728,
+          "or": 0.2109090909090909
+        },
+        "normal_all_types_false_alarm": {
+          "ae": 0.07161803713527852,
+          "clf": 0.01273209549071618,
+          "or": 0.08010610079575597
+        },
+        "false_alarm_by_type": {
+          "camera": {
+            "ae": 0.1744186046511628,
+            "clf": 0.0,
+            "or": 0.1744186046511628,
+            "has_ae": true
+          },
+          "coffee_maker": {
+            "ae": 0.06363636363636363,
+            "clf": 0.0,
+            "or": 0.06363636363636363,
+            "has_ae": true
+          },
+          "sentry": {
+            "ae": 0.027932960893854747,
+            "clf": 0.0,
+            "or": 0.027932960893854747,
+            "has_ae": true
+          },
+          "smart_bulb": {
+            "ae": 0.10909090909090909,
+            "clf": 0.0,
+            "or": 0.10909090909090909,
+            "has_ae": true
+          },
+          "smart_plug": {
+            "ae": 0.017857142857142856,
+            "clf": 0.0,
+            "or": 0.017857142857142856,
+            "has_ae": true
+          },
+          "smart_tv": {
+            "ae": 0.06923076923076923,
+            "clf": 0.0,
+            "or": 0.06923076923076923,
+            "has_ae": true
+          },
+          "uprint": {
+            "ae": 0.15272727272727274,
+            "clf": 0.08727272727272728,
+            "or": 0.2109090909090909,
+            "has_ae": true
+          },
+          "voice_assistant": {
+            "ae": 0.0,
+            "clf": 0.0,
+            "or": 0.0,
+            "has_ae": true
+          },
+          "weather_station": {
+            "ae": 0.016,
+            "clf": 0.0,
+            "or": 0.016,
+            "has_ae": true
+          }
+        }
+      }
+    },
+    {
+      "step7": {
+        "camera": {
+          "n_train": 521,
+          "false_alarm": 0.19186046511627908,
+          "impersonation_auroc": 0.8740038556048819,
+          "impersonation_detect": 0.6211325160537069
+        },
+        "coffee_maker": {
+          "n_train": 335,
+          "false_alarm": 0.03636363636363636,
+          "impersonation_auroc": 0.9980332906530089,
+          "impersonation_detect": 1.0
+        },
+        "sentry": {
+          "n_train": 557,
+          "false_alarm": 0.0446927374301676,
+          "impersonation_auroc": 0.9846286848258201,
+          "impersonation_detect": 0.9689331770222743
+        },
+        "smart_bulb": {
+          "n_train": 335,
+          "false_alarm": 0.03636363636363636,
+          "impersonation_auroc": 1.0,
+          "impersonation_detect": 1.0
+        },
+        "smart_plug": {
+          "n_train": 181,
+          "false_alarm": 0.017857142857142856,
+          "impersonation_auroc": 0.9840271811294228,
+          "impersonation_detect": 0.6238381629305632
+        },
+        "smart_tv": {
+          "n_train": 1566,
+          "false_alarm": 0.09038461538461538,
+          "impersonation_auroc": 0.9562355593124824,
+          "impersonation_detect": 0.8842490842490842
+        },
+        "uprint": {
+          "n_train": 867,
+          "false_alarm": 0.14909090909090908,
+          "impersonation_auroc": 0.9410660643704121,
+          "impersonation_detect": 0.8956521739130435,
+          "attack_auroc": 0.8174316842293268,
+          "attack_detect_all": 0.5166994106090373,
+          "attack_detect_test": 0.5148514851485149,
+          "n_attack_all": 509,
+          "n_attack_test": 101
+        },
+        "voice_assistant": {
+          "n_train": 1019,
+          "false_alarm": 0.0,
+          "impersonation_auroc": 0.996412219872018,
+          "impersonation_detect": 0.23076923076923078
+        },
+        "weather_station": {
+          "n_train": 383,
+          "false_alarm": 0.016,
+          "impersonation_auroc": 0.9772227272727273,
+          "impersonation_detect": 0.9125
+        }
+      },
+      "step8": {
+        "all_normal": {
+          "attack_detect": 0.9702970297029703,
+          "false_alarm_same_type": 0.08727272727272728,
+          "false_alarm_other_types": 0.0,
+          "auroc_same_type": 0.986930693069307,
+          "precision": 0.8032786885245902,
+          "recall": 0.9702970297029703,
+          "f1": 0.8789237668161435,
+          "n_train_normal": 5764,
+          "n_train_attack": 307,
+          "n_test_attack": 101
+        },
+        "attack_type_normal_only": {
+          "attack_detect": 0.9603960396039604,
+          "false_alarm_same_type": 0.04363636363636364,
+          "false_alarm_other_types": 0.0484472049689441,
+          "auroc_same_type": 0.9852745274527454,
+          "precision": 0.8899082568807339,
+          "recall": 0.9603960396039604,
+          "f1": 0.9238095238095239,
+          "n_train_normal": 867,
+          "n_train_attack": 307,
+          "n_test_attack": 101
+        }
+      },
+      "step9": {
+        "attack_test": {
+          "ae": 0.5148514851485149,
+          "clf": 0.9702970297029703,
+          "or": 0.9702970297029703,
+          "n": 101
+        },
+        "normal_same_type_false_alarm": {
+          "ae": 0.14909090909090908,
+          "clf": 0.08727272727272728,
+          "or": 0.20727272727272728
+        },
+        "normal_all_types_false_alarm": {
+          "ae": 0.07427055702917772,
+          "clf": 0.01273209549071618,
+          "or": 0.08275862068965517
+        },
+        "false_alarm_by_type": {
+          "camera": {
+            "ae": 0.19186046511627908,
+            "clf": 0.0,
+            "or": 0.19186046511627908,
+            "has_ae": true
+          },
+          "coffee_maker": {
+            "ae": 0.03636363636363636,
+            "clf": 0.0,
+            "or": 0.03636363636363636,
+            "has_ae": true
+          },
+          "sentry": {
+            "ae": 0.0446927374301676,
+            "clf": 0.0,
+            "or": 0.0446927374301676,
+            "has_ae": true
+          },
+          "smart_bulb": {
+            "ae": 0.03636363636363636,
+            "clf": 0.0,
+            "or": 0.03636363636363636,
+            "has_ae": true
+          },
+          "smart_plug": {
+            "ae": 0.017857142857142856,
+            "clf": 0.0,
+            "or": 0.017857142857142856,
+            "has_ae": true
+          },
+          "smart_tv": {
+            "ae": 0.09038461538461538,
+            "clf": 0.0,
+            "or": 0.09038461538461538,
+            "has_ae": true
+          },
+          "uprint": {
+            "ae": 0.14909090909090908,
+            "clf": 0.08727272727272728,
+            "or": 0.20727272727272728,
+            "has_ae": true
+          },
+          "voice_assistant": {
+            "ae": 0.0,
+            "clf": 0.0,
+            "or": 0.0,
+            "has_ae": true
+          },
+          "weather_station": {
+            "ae": 0.016,
+            "clf": 0.0,
+            "or": 0.016,
+            "has_ae": true
+          }
+        }
+      }
+    },
+    {
+      "step7": {
+        "camera": {
+          "n_train": 521,
+          "false_alarm": 0.1744186046511628,
+          "impersonation_auroc": 0.7921129800839002,
+          "impersonation_detect": 0.44950379451255107
+        },
+        "coffee_maker": {
+          "n_train": 335,
+          "false_alarm": 0.045454545454545456,
+          "impersonation_auroc": 0.9988373879641486,
+          "impersonation_detect": 1.0
+        },
+        "sentry": {
+          "n_train": 557,
+          "false_alarm": 0.03910614525139665,
+          "impersonation_auroc": 0.9844223804253146,
+          "impersonation_detect": 0.97010550996483
+        },
+        "smart_bulb": {
+          "n_train": 335,
+          "false_alarm": 0.03636363636363636,
+          "impersonation_auroc": 1.0,
+          "impersonation_detect": 1.0
+        },
+        "smart_plug": {
+          "n_train": 181,
+          "false_alarm": 0.017857142857142856,
+          "impersonation_auroc": 0.9769389986721863,
+          "impersonation_detect": 0.644614543466375
+        },
+        "smart_tv": {
+          "n_train": 1566,
+          "false_alarm": 0.075,
+          "impersonation_auroc": 0.9458382642998027,
+          "impersonation_detect": 0.8725274725274725
+        },
+        "uprint": {
+          "n_train": 867,
+          "false_alarm": 0.15636363636363637,
+          "impersonation_auroc": 0.9465635234330888,
+          "impersonation_detect": 0.9037267080745341,
+          "attack_auroc": 0.8379496338631899,
+          "attack_detect_all": 0.5265225933202358,
+          "attack_detect_test": 0.5148514851485149,
+          "n_attack_all": 509,
+          "n_attack_test": 101
+        },
+        "voice_assistant": {
+          "n_train": 1019,
+          "false_alarm": 0.0,
+          "impersonation_auroc": 0.9961291753843095,
+          "impersonation_detect": 0.21460892049127342
+        },
+        "weather_station": {
+          "n_train": 383,
+          "false_alarm": 0.008,
+          "impersonation_auroc": 0.97635,
+          "impersonation_detect": 0.8767045454545455
+        }
+      },
+      "step8": {
+        "all_normal": {
+          "attack_detect": 0.9702970297029703,
+          "false_alarm_same_type": 0.08727272727272728,
+          "false_alarm_other_types": 0.0,
+          "auroc_same_type": 0.986930693069307,
+          "precision": 0.8032786885245902,
+          "recall": 0.9702970297029703,
+          "f1": 0.8789237668161435,
+          "n_train_normal": 5764,
+          "n_train_attack": 307,
+          "n_test_attack": 101
+        },
+        "attack_type_normal_only": {
+          "attack_detect": 0.9603960396039604,
+          "false_alarm_same_type": 0.04363636363636364,
+          "false_alarm_other_types": 0.0484472049689441,
+          "auroc_same_type": 0.9852745274527454,
+          "precision": 0.8899082568807339,
+          "recall": 0.9603960396039604,
+          "f1": 0.9238095238095239,
+          "n_train_normal": 867,
+          "n_train_attack": 307,
+          "n_test_attack": 101
+        }
+      },
+      "step9": {
+        "attack_test": {
+          "ae": 0.5148514851485149,
+          "clf": 0.9702970297029703,
+          "or": 0.9702970297029703,
+          "n": 101
+        },
+        "normal_same_type_false_alarm": {
+          "ae": 0.15636363636363637,
+          "clf": 0.08727272727272728,
+          "or": 0.21818181818181817
+        },
+        "normal_all_types_false_alarm": {
+          "ae": 0.06896551724137931,
+          "clf": 0.01273209549071618,
+          "or": 0.0779840848806366
+        },
+        "false_alarm_by_type": {
+          "camera": {
+            "ae": 0.1744186046511628,
+            "clf": 0.0,
+            "or": 0.1744186046511628,
+            "has_ae": true
+          },
+          "coffee_maker": {
+            "ae": 0.045454545454545456,
+            "clf": 0.0,
+            "or": 0.045454545454545456,
+            "has_ae": true
+          },
+          "sentry": {
+            "ae": 0.03910614525139665,
+            "clf": 0.0,
+            "or": 0.03910614525139665,
+            "has_ae": true
+          },
+          "smart_bulb": {
+            "ae": 0.03636363636363636,
+            "clf": 0.0,
+            "or": 0.03636363636363636,
+            "has_ae": true
+          },
+          "smart_plug": {
+            "ae": 0.017857142857142856,
+            "clf": 0.0,
+            "or": 0.017857142857142856,
+            "has_ae": true
+          },
+          "smart_tv": {
+            "ae": 0.075,
+            "clf": 0.0,
+            "or": 0.075,
+            "has_ae": true
+          },
+          "uprint": {
+            "ae": 0.15636363636363637,
+            "clf": 0.08727272727272728,
+            "or": 0.21818181818181817,
+            "has_ae": true
+          },
+          "voice_assistant": {
+            "ae": 0.0,
+            "clf": 0.0,
+            "or": 0.0,
+            "has_ae": true
+          },
+          "weather_station": {
+            "ae": 0.008,
+            "clf": 0.0,
+            "or": 0.008,
+            "has_ae": true
+          }
+        }
+      }
+    }
+  ],
+  "shap_global_importance": {
+    "win_std": 1.423,
+    "iat_min": 1.1861,
+    "bytes_sum": 0.6282,
+    "frac_port_mqtt": 0.5497,
+    "bytes_max": 0.5305,
+    "frac_tcp": 0.4041,
+    "frac_small_pkt": 0.337,
+    "bytes_mean": 0.2933,
+    "win_mean": 0.2459,
+    "bytes_std": 0.2319,
+    "ttl_mean": 0.0646,
+    "bytes_min": 0.0504
+  }
+}

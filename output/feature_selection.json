@@ -1,0 +1,111 @@
+{
+  "n_features_all": 31,
+  "k_selected": 12,
+  "selected": [
+    "win_mean",
+    "win_std",
+    "bytes_mean",
+    "iat_min",
+    "bytes_max",
+    "ttl_mean",
+    "bytes_std",
+    "bytes_min",
+    "frac_small_pkt",
+    "frac_port_mqtt",
+    "frac_tcp",
+    "bytes_sum"
+  ],
+  "tolerance": 0.005,
+  "seeds": 3,
+  "val_macro_f1_all": 0.9879350869026781,
+  "topk": {
+    "3": {
+      "val_macro_f1": 0.8410273260694637,
+      "val_acc": 0.8707581227436824
+    },
+    "5": {
+      "val_macro_f1": 0.9401011283238531,
+      "val_acc": 0.951624548736462
+    },
+    "8": {
+      "val_macro_f1": 0.97241521208269,
+      "val_acc": 0.9819494584837546
+    },
+    "10": {
+      "val_macro_f1": 0.9567324767583248,
+      "val_acc": 0.9754512635379061
+    },
+    "12": {
+      "val_macro_f1": 0.9851981591141233,
+      "val_acc": 0.9862815884476536
+    },
+    "15": {
+      "val_macro_f1": 0.9774648857928434,
+      "val_acc": 0.9689530685920578
+    },
+    "20": {
+      "val_macro_f1": 0.9882252542786724,
+      "val_acc": 0.9833935018050542
+    },
+    "25": {
+      "val_macro_f1": 0.9885580633399619,
+      "val_acc": 0.9805054151624549
+    },
+    "31": {
+      "val_macro_f1": 0.9854532662390391,
+      "val_acc": 0.9790613718411553
+    }
+  },
+  "ablation": {
+    "volume": {
+      "n_features": 3,
+      "drop_group_val_f1": 0.9850844092221903,
+      "only_group_val_f1": 0.652834304936088,
+      "drop_delta": -0.0028506776804877454
+    },
+    "pkt_size": {
+      "n_features": 6,
+      "drop_group_val_f1": 0.9649301557606588,
+      "only_group_val_f1": 0.8082528801393923,
+      "drop_delta": -0.02300493114201929
+    },
+    "timing": {
+      "n_features": 4,
+      "drop_group_val_f1": 0.9579267625129941,
+      "only_group_val_f1": 0.6695909432214627,
+      "drop_delta": -0.030008324389683927
+    },
+    "protocol": {
+      "n_features": 4,
+      "drop_group_val_f1": 0.9852969185217159,
+      "only_group_val_f1": 0.42024442006518076,
+      "drop_delta": -0.0026381683809622025
+    },
+    "destination": {
+      "n_features": 3,
+      "drop_group_val_f1": 0.9731501556597851,
+      "only_group_val_f1": 0.39906603727208906,
+      "drop_delta": -0.01478493124289293
+    },
+    "ip_tcp_hdr": {
+      "n_features": 4,
+      "drop_group_val_f1": 0.8939280112460652,
+      "only_group_val_f1": 0.8341724759919801,
+      "drop_delta": -0.09400707565661282
+    },
+    "ports": {
+      "n_features": 7,
+      "drop_group_val_f1": 0.9876623977999567,
+      "only_group_val_f1": 0.48084373850176093,
+      "drop_delta": -0.0002726891027213796
+    }
+  },
+  "test_all": {
+    "macro_f1": 0.9763305012996196,
+    "acc": 0.9724238026124818
+  },
+  "test_selected": {
+    "macro_f1": 0.9820754897639556,
+    "acc": 0.9825834542815675
+  }
+}

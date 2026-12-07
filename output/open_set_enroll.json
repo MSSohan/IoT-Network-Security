@@ -1,0 +1,815 @@
+{
+  "features": [
+    "win_mean",
+    "win_std",
+    "bytes_mean",
+    "iat_min",
+    "bytes_max",
+    "ttl_mean",
+    "bytes_std",
+    "bytes_min",
+    "frac_small_pkt",
+    "frac_port_mqtt",
+    "frac_tcp",
+    "bytes_sum"
+  ],
+  "summary": {
+    "step4|mahalanobis|auroc": {
+      "mean": 0.8539194787131108,
+      "std": 0.01073907978485222
+    },
+    "step4|mahalanobis|p95_thr_detect": {
+      "mean": 0.33033854166666665,
+      "std": 0.12322566100782731
+    },
+    "step4|mahalanobis|p95_thr_known_reject": {
+      "mean": 0.0582970488630866,
+      "std": 0.003263361771463967
+    },
+    "step4|mahalanobis|loo_thr_detect": {
+      "mean": 0.4569855485236733,
+      "std": 0.07587913463548453
+    },
+    "step4|mahalanobis|loo_thr_known_reject": {
+      "mean": 0.16118368005160458,
+      "std": 0.02016642302668879
+    },
+    "step4|mahalanobis|loo_thr_detect_per_device|1c:fe:2b:98:16:dd": {
+      "mean": 0.4047197640117994,
+      "std": 0.20462878292517284
+    },
+    "step4|mahalanobis|loo_thr_detect_per_device|84:f3:eb:0d:7f:2e": {
+      "mean": 0.016091954022988506,
+      "std": 0.01065933160401805
+    },
+    "step4|mahalanobis|loo_thr_detect_per_device|70:ee:50:6b:a8:1a": {
+      "mean": 0.950144927536232,
+      "std": 0.01775465835491423
+    },
+    "step4|energy_embedding|auroc": {
+      "mean": 0.8333830354983066,
+      "std": 0.005756652652301849
+    },
+    "step4|energy_embedding|p95_thr_detect": {
+      "mean": 0.26653645833333334,
+      "std": 0.09801980937297261
+    },
+    "step4|energy_embedding|p95_thr_known_reject": {
+      "mean": 0.0544267053701016,
+      "std": 0.0021363717625369747
+    },
+    "step4|energy_embedding|loo_thr_detect": {
+      "mean": 0.5431703518938663,
+      "std": 0.0103951829684857
+    },
+    "step4|energy_embedding|loo_thr_known_reject": {
+      "mean": 0.1643283341396549,
+      "std": 0.021968970428417646
+    },
+    "step4|energy_embedding|loo_thr_detect_per_device|1c:fe:2b:98:16:dd": {
+      "mean": 0.6499508357915437,
+      "std": 0.02512901922511433
+    },
+    "step4|energy_embedding|loo_thr_detect_per_device|84:f3:eb:0d:7f:2e": {
+      "mean": 0.017241379310344827,
+      "std": 0.019506393963766827
+    },
+    "step4|energy_embedding|loo_thr_detect_per_device|70:ee:50:6b:a8:1a": {
+      "mean": 0.9623188405797102,
+      "std": 0.03239122329205564
+    },
+    "step4|lgbm_maxprob|auroc": {
+      "mean": 0.8788458703737301,
+      "std": 0.0
+    },
+    "step4|lgbm_maxprob|p95_thr_detect": {
+      "mean": 0.4585937500000001,
+      "std": 5.551115123125783e-17
+    },
+    "step4|lgbm_maxprob|p95_thr_known_reject": {
+      "mean": 0.05587808417997097,
+      "std": 0.0
+    },
+    "step4|lgbm_maxprob|loo_thr_detect": {
+      "mean": 0.6016456078745288,
+      "std": 0.0
+    },
+    "step4|lgbm_maxprob|loo_thr_known_reject": {
+      "mean": 0.16037735849056603,
+      "std": 0.0
+    },
+    "step4|lgbm_maxprob|loo_thr_detect_per_device|1c:fe:2b:98:16:dd": {
+      "mean": 0.8206489675516225,
+      "std": 1.1102230246251565e-16
+    },
+    "step4|lgbm_maxprob|loo_thr_detect_per_device|84:f3:eb:0d:7f:2e": {
+      "mean": 0.006896551724137931,
+      "std": 0.0
+    },
+    "step4|lgbm_maxprob|loo_thr_detect_per_device|70:ee:50:6b:a8:1a": {
+      "mean": 0.9773913043478261,
+      "std": 0.0
+    },
+    "step4|lgbm_energy|auroc": {
+      "mean": 0.8782545468976778,
+      "std": 0.0
+    },
+    "step4|lgbm_energy|p95_thr_detect": {
+      "mean": 0.57890625,
+      "std": 0.0
+    },
+    "step4|lgbm_energy|p95_thr_known_reject": {
+      "mean": 0.055152394775036286,
+      "std": 0.0
+    },
+    "step4|lgbm_energy|loo_thr_detect": {
+      "mean": 0.5820805526440319,
+      "std": 0.0
+    },
+    "step4|lgbm_energy|loo_thr_known_reject": {
+      "mean": 0.15965166908563136,
+      "std": 0.0
+    },
+    "step4|lgbm_energy|loo_thr_detect_per_device|1c:fe:2b:98:16:dd": {
+      "mean": 0.8106194690265487,
+      "std": 0.0
+    },
+    "step4|lgbm_energy|loo_thr_detect_per_device|84:f3:eb:0d:7f:2e": {
+      "mean": 0.0034482758620689655,
+      "std": 0.0
+    },
+    "step4|lgbm_energy|loo_thr_detect_per_device|70:ee:50:6b:a8:1a": {
+      "mean": 0.9321739130434783,
+      "std": 0.0
+    },
+    "step5|known_acc_12way": {
+      "mean": 0.9044508950169328,
+      "std": 0.0051768104883968945
+    },
+    "step5|by_enroll_windows|6|minutes": {
+      "mean": 0.5,
+      "std": 0.0
+    },
+    "step5|by_enroll_windows|6|new_device_acc": {
+      "mean": 0.454247078902455,
+      "std": 0.02365832195348738
+    },
+    "step5|by_enroll_windows|6|known_acc_after_enroll": {
+      "mean": 0.8074504112239961,
+      "std": 0.034551419883812884
+    },
+    "step5|by_enroll_windows|6|n_new_eval_windows": {
+      "mean": 2539.0,
+      "std": 0.0
+    },
+    "step5|by_enroll_windows|6|raw_new_device_acc": {
+      "mean": 0.525009846396219,
+      "std": 0.0
+    },
+    "step5|by_enroll_windows|6|raw_known_acc_after_enroll": {
+      "mean": 0.502177068214804,
+      "std": 0.0
+    },
+    "step5|by_enroll_windows|6|per_device|1c:fe:2b:98:16:dd|acc": {
+      "mean": 0.5932069510268563,
+      "std": 0.039058613922010856
+    },
+    "step5|by_enroll_windows|6|per_device|1c:fe:2b:98:16:dd|top_confused_frac": {
+      "mean": 0.31062401263823064,
+      "std": 0.04281371868351095
+    },
+    "step5|by_enroll_windows|6|per_device|84:f3:eb:0d:7f:2e|acc": {
+      "mean": 0.3321554770318021,
+      "std": 0.08396719397230445
+    },
+    "step5|by_enroll_windows|6|per_device|84:f3:eb:0d:7f:2e|top_confused_frac": {
+      "mean": 0.6678445229681979,
+      "std": 0.08396719397230441
+    },
+    "step5|by_enroll_windows|6|per_device|70:ee:50:6b:a8:1a|acc": {
+      "mean": 0.10211267605633804,
+      "std": 0.02366413750429103
+    },
+    "step5|by_enroll_windows|6|per_device|70:ee:50:6b:a8:1a|top_confused_frac": {
+      "mean": 0.3174882629107981,
+      "std": 0.042651038287808966
+    },
+    "step5|by_enroll_windows|12|minutes": {
+      "mean": 1.0,
+      "std": 0.0
+    },
+    "step5|by_enroll_windows|12|new_device_acc": {
+      "mean": 0.42721142403808016,
+      "std": 0.05822513203994478
+    },
+    "step5|by_enroll_windows|12|known_acc_after_enroll": {
+      "mean": 0.8226898887276245,
+      "std": 0.040466900598707195
+    },
+    "step5|by_enroll_windows|12|n_new_eval_windows": {
+      "mean": 2521.0,
+      "std": 0.0
+    },
+    "step5|by_enroll_windows|12|raw_new_device_acc": {
+      "mean": 0.46172153907179697,
+      "std": 5.551115123125783e-17
+    },
+    "step5|by_enroll_windows|12|raw_known_acc_after_enroll": {
+      "mean": 0.4811320754716981,
+      "std": 0.0
+    },
+    "step5|by_enroll_windows|12|per_device|1c:fe:2b:98:16:dd|acc": {
+      "mean": 0.5037653586999603,
+      "std": 0.06735503485557513
+    },
+    "step5|by_enroll_windows|12|per_device|1c:fe:2b:98:16:dd|top_confused_frac": {
+      "mean": 0.3983353151010702,
+      "std": 0.0673964215160626
+    },
+    "step5|by_enroll_windows|12|per_device|84:f3:eb:0d:7f:2e|acc": {
+      "mean": 0.37424789410348974,
+      "std": 0.06593322518316595
+    },
+    "step5|by_enroll_windows|12|per_device|84:f3:eb:0d:7f:2e|top_confused_frac": {
+      "mean": 0.6257521058965102,
+      "std": 0.06593322518316597
+    },
+    "step5|by_enroll_windows|12|per_device|70:ee:50:6b:a8:1a|acc": {
+      "mean": 0.22419928825622773,
+      "std": 0.10961008148537611
+    },
+    "step5|by_enroll_windows|12|per_device|70:ee:50:6b:a8:1a|top_confused_frac": {
+      "mean": 0.3208778173190984,
+      "std": 0.04130601505689241
+    },
+    "step5|by_enroll_windows|24|minutes": {
+      "mean": 2.0,
+      "std": 0.0
+    },
+    "step5|by_enroll_windows|24|new_device_acc": {
+      "mean": 0.4618376928236083,
+      "std": 0.03904641865159035
+    },
+    "step5|by_enroll_windows|24|known_acc_after_enroll": {
+      "mean": 0.7873730043541364,
+      "std": 0.02615168215140704
+    },
+    "step5|by_enroll_windows|24|n_new_eval_windows": {
+      "mean": 2485.0,
+      "std": 0.0
+    },
+    "step5|by_enroll_windows|24|raw_new_device_acc": {
+      "mean": 0.5251509054325956,
+      "std": 0.0
+    },
+    "step5|by_enroll_windows|24|raw_known_acc_after_enroll": {
+      "mean": 0.4259796806966618,
+      "std": 0.0
+    },
+    "step5|by_enroll_windows|24|per_device|1c:fe:2b:98:16:dd|acc": {
+      "mean": 0.5373253493013972,
+      "std": 0.042872839028611144
+    },
+    "step5|by_enroll_windows|24|per_device|1c:fe:2b:98:16:dd|top_confused_frac": {
+      "mean": 0.3650698602794411,
+      "std": 0.04687092571898141
+    },
+    "step5|by_enroll_windows|24|per_device|84:f3:eb:0d:7f:2e|acc": {
+      "mean": 0.41257861635220133,
+      "std": 0.0681570675931777
+    },
+    "step5|by_enroll_windows|24|per_device|84:f3:eb:0d:7f:2e|top_confused_frac": {
+      "mean": 0.5874213836477987,
+      "std": 0.06815706759317768
+    },
+    "step5|by_enroll_windows|24|per_device|70:ee:50:6b:a8:1a|acc": {
+      "mean": 0.25636363636363635,
+      "std": 0.1263080322396975
+    },
+    "step5|by_enroll_windows|24|per_device|70:ee:50:6b:a8:1a|top_confused_frac": {
+      "mean": 0.2872727272727273,
+      "std": 0.08173059284724744
+    },
+    "step5|by_enroll_windows|60|minutes": {
+      "mean": 5.0,
+      "std": 0.0
+    },
+    "step5|by_enroll_windows|60|new_device_acc": {
+      "mean": 0.5079231524330389,
+      "std": 0.016603230277873665
+    },
+    "step5|by_enroll_windows|60|known_acc_after_enroll": {
+      "mean": 0.7798742138364781,
+      "std": 0.027552846613824965
+    },
+    "step5|by_enroll_windows|60|n_new_eval_windows": {
+      "mean": 2377.0,
+      "std": 0.0
+    },
+    "step5|by_enroll_windows|60|raw_new_device_acc": {
+      "mean": 0.5283971392511569,
+      "std": 0.0
+    },
+    "step5|by_enroll_windows|60|raw_known_acc_after_enroll": {
+      "mean": 0.42380261248185774,
+      "std": 0.0
+    },
+    "step5|by_enroll_windows|60|per_device|1c:fe:2b:98:16:dd|acc": {
+      "mean": 0.576703386372909,
+      "std": 0.037799747125800094
+    },
+    "step5|by_enroll_windows|60|per_device|1c:fe:2b:98:16:dd|top_confused_frac": {
+      "mean": 0.3253773969808242,
+      "std": 0.04164665528931039
+    },
+    "step5|by_enroll_windows|60|per_device|84:f3:eb:0d:7f:2e|acc": {
+      "mean": 0.4919941775836972,
+      "std": 0.043131098660928825
+    },
+    "step5|by_enroll_windows|60|per_device|84:f3:eb:0d:7f:2e|top_confused_frac": {
+      "mean": 0.5080058224163028,
+      "std": 0.04313109866092884
+    },
+    "step5|by_enroll_windows|60|per_device|70:ee:50:6b:a8:1a|acc": {
+      "mean": 0.29636835278858625,
+      "std": 0.0663066175544553
+    },
+    "step5|by_enroll_windows|60|per_device|70:ee:50:6b:a8:1a|top_confused_frac": {
+      "mean": 0.24448767833981844,
+      "std": 0.05331196864997305
+    }
+  },
+  "runs": [
+    {
+      "step4": {
+        "mahalanobis": {
+          "auroc": 0.8624384864840349,
+          "p95_thr_detect": 0.31328125,
+          "p95_thr_known_reject": 0.05370101596516691,
+          "loo_thr_detect": 0.35042932810880695,
+          "loo_thr_known_reject": 0.137155297532656,
+          "loo_thr_detect_per_device": {
+            "1c:fe:2b:98:16:dd": 0.1191740412979351,
+            "84:f3:eb:0d:7f:2e": 0.006896551724137931,
+            "70:ee:50:6b:a8:1a": 0.9252173913043479
+          }
+        },
+        "energy_embedding": {
+          "auroc": 0.8308383980406386,
+          "p95_thr_detect": 0.243359375,
+          "p95_thr_known_reject": 0.05152394775036284,
+          "loo_thr_detect": 0.5371316406693408,
+          "loo_thr_known_reject": 0.17876149008224482,
+          "loo_thr_detect_per_device": {
+            "1c:fe:2b:98:16:dd": 0.623598820058997,
+            "84:f3:eb:0d:7f:2e": 0.0034482758620689655,
+            "70:ee:50:6b:a8:1a": 0.9843478260869565
+          }
+        },
+        "lgbm_maxprob": {
+          "auroc": 0.8788458703737301,
+          "p95_thr_detect": 0.45859375,
+          "p95_thr_known_reject": 0.05587808417997097,
+          "loo_thr_detect": 0.6016456078745288,
+          "loo_thr_known_reject": 0.16037735849056603,
+          "loo_thr_detect_per_device": {
+            "1c:fe:2b:98:16:dd": 0.8206489675516224,
+            "84:f3:eb:0d:7f:2e": 0.006896551724137931,
+            "70:ee:50:6b:a8:1a": 0.9773913043478261
+          }
+        },
+        "lgbm_energy": {
+          "auroc": 0.8782545468976778,
+          "p95_thr_detect": 0.57890625,
+          "p95_thr_known_reject": 0.055152394775036286,
+          "loo_thr_detect": 0.5820805526440319,
+          "loo_thr_known_reject": 0.15965166908563136,
+          "loo_thr_detect_per_device": {
+            "1c:fe:2b:98:16:dd": 0.8106194690265487,
+            "84:f3:eb:0d:7f:2e": 0.0034482758620689655,
+            "70:ee:50:6b:a8:1a": 0.9321739130434783
+          }
+        }
+      },
+      "step5": {
+        "known_acc_12way": 0.9114658925979681,
+        "by_enroll_windows": {
+          "6": {
+            "minutes": 0.5,
+            "new_device_acc": 0.4399369830641985,
+            "known_acc_after_enroll": 0.7830188679245284,
+            "n_new_eval_windows": 2539,
+            "raw_new_device_acc": 0.525009846396219,
+            "raw_known_acc_after_enroll": 0.502177068214804,
+            "per_device": {
+              "1c:fe:2b:98:16:dd": {
+                "acc": 0.5835308056872038,
+                "top_confused_with": "ac:f1:08:4e:00:82 (LG SMART TV BT)",
+                "top_confused_frac": 0.31161137440758296
+              },
+              "84:f3:eb:0d:7f:2e": {
+                "acc": 0.29328621908127206,
+                "top_confused_with": "50:02:91:c9:4b:b5 (dec_8_sentry)",
+                "top_confused_frac": 0.7067137809187279
+              },
+              "70:ee:50:6b:a8:1a": {
+                "acc": 0.08626760563380281,
+                "top_confused_with": "c4:dd:57:13:07:c6 (Gosund Bulb BT)",
+                "top_confused_frac": 0.3767605633802817
+              }
+            }
+          },
+          "12": {
+            "minutes": 1.0,
+            "new_device_acc": 0.4093613645378818,
+            "known_acc_after_enroll": 0.7670537010159652,
+            "n_new_eval_windows": 2521,
+            "raw_new_device_acc": 0.4617215390717969,
+            "raw_known_acc_after_enroll": 0.4811320754716981,
+            "per_device": {
+              "1c:fe:2b:98:16:dd": {
+                "acc": 0.5297265160523187,
+                "top_confused_with": "ac:f1:08:4e:00:82 (LG SMART TV BT)",
+                "top_confused_frac": 0.37098692033293695
+              },
+              "84:f3:eb:0d:7f:2e": {
+                "acc": 0.3574007220216607,
+                "top_confused_with": "50:02:91:c9:4b:b5 (dec_8_sentry)",
+                "top_confused_frac": 0.6425992779783394
+              },
+              "70:ee:50:6b:a8:1a": {
+                "acc": 0.07473309608540925,
+                "top_confused_with": "c4:dd:57:13:07:c6 (Gosund Bulb BT)",
+                "top_confused_frac": 0.37722419928825623
+              }
+            }
+          },
+          "24": {
+            "minutes": 2.0,
+            "new_device_acc": 0.4289738430583501,
+            "known_acc_after_enroll": 0.7568940493468795,
+            "n_new_eval_windows": 2485,
+            "raw_new_device_acc": 0.5251509054325956,
+            "raw_known_acc_after_enroll": 0.4259796806966618,
+            "per_device": {
+              "1c:fe:2b:98:16:dd": {
+                "acc": 0.5449101796407185,
+                "top_confused_with": "ac:f1:08:4e:00:82 (LG SMART TV BT)",
+                "top_confused_frac": 0.3592814371257485
+              },
+              "84:f3:eb:0d:7f:2e": {
+                "acc": 0.4226415094339623,
+                "top_confused_with": "50:02:91:c9:4b:b5 (dec_8_sentry)",
+                "top_confused_frac": 0.5773584905660377
+              },
+              "70:ee:50:6b:a8:1a": {
+                "acc": 0.08,
+                "top_confused_with": "c4:dd:57:13:07:c6 (Gosund Bulb BT)",
+                "top_confused_frac": 0.3781818181818182
+              }
+            }
+          },
+          "60": {
+            "minutes": 5.0,
+            "new_device_acc": 0.5035759360538494,
+            "known_acc_after_enroll": 0.7460087082728593,
+            "n_new_eval_windows": 2377,
+            "raw_new_device_acc": 0.5283971392511569,
+            "raw_known_acc_after_enroll": 0.42380261248185774,
+            "per_device": {
+              "1c:fe:2b:98:16:dd": {
+                "acc": 0.5960832313341493,
+                "top_confused_with": "ac:f1:08:4e:00:82 (LG SMART TV BT)",
+                "top_confused_frac": 0.30660954712362304
+              },
+              "84:f3:eb:0d:7f:2e": {
+                "acc": 0.5109170305676856,
+                "top_confused_with": "50:02:91:c9:4b:b5 (dec_8_sentry)",
+                "top_confused_frac": 0.4890829694323144
+              },
+              "70:ee:50:6b:a8:1a": {
+                "acc": 0.20622568093385213,
+                "top_confused_with": "c4:dd:57:13:07:c6 (Gosund Bulb BT)",
+                "top_confused_frac": 0.2490272373540856
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "step4": {
+        "mahalanobis": {
+          "auroc": 0.8387713738207547,
+          "p95_thr_detect": 0.188671875,
+          "p95_thr_known_reject": 0.06095791001451379,
+          "loo_thr_detect": 0.4992730478418608,
+          "loo_thr_known_reject": 0.18650217706821481,
+          "loo_thr_detect_per_device": {
+            "1c:fe:2b:98:16:dd": 0.5067846607669616,
+            "84:f3:eb:0d:7f:2e": 0.03103448275862069,
+            "70:ee:50:6b:a8:1a": 0.96
+          }
+        },
+        "energy_embedding": {
+          "auroc": 0.827958176478592,
+          "p95_thr_detect": 0.159765625,
+          "p95_thr_known_reject": 0.05660377358490566,
+          "loo_thr_detect": 0.5577974729449434,
+          "loo_thr_known_reject": 0.18093855829704886,
+          "loo_thr_detect_per_device": {
+            "1c:fe:2b:98:16:dd": 0.6424778761061947,
+            "84:f3:eb:0d:7f:2e": 0.04482758620689655,
+            "70:ee:50:6b:a8:1a": 0.9860869565217392
+          }
+        },
+        "lgbm_maxprob": {
+          "auroc": 0.8788458703737301,
+          "p95_thr_detect": 0.45859375,
+          "p95_thr_known_reject": 0.05587808417997097,
+          "loo_thr_detect": 0.6016456078745288,
+          "loo_thr_known_reject": 0.16037735849056603,
+          "loo_thr_detect_per_device": {
+            "1c:fe:2b:98:16:dd": 0.8206489675516224,
+            "84:f3:eb:0d:7f:2e": 0.006896551724137931,
+            "70:ee:50:6b:a8:1a": 0.9773913043478261
+          }
+        },
+        "lgbm_energy": {
+          "auroc": 0.8782545468976778,
+          "p95_thr_detect": 0.57890625,
+          "p95_thr_known_reject": 0.055152394775036286,
+          "loo_thr_detect": 0.5820805526440319,
+          "loo_thr_known_reject": 0.15965166908563136,
+          "loo_thr_detect_per_device": {
+            "1c:fe:2b:98:16:dd": 0.8106194690265487,
+            "84:f3:eb:0d:7f:2e": 0.0034482758620689655,
+            "70:ee:50:6b:a8:1a": 0.9321739130434783
+          }
+        }
+      },
+      "step5": {
+        "known_acc_12way": 0.8991291727140783,
+        "by_enroll_windows": {
+          "6": {
+            "minutes": 0.5,
+            "new_device_acc": 0.48759354076408035,
+            "known_acc_after_enroll": 0.8563134978229318,
+            "n_new_eval_windows": 2539,
+            "raw_new_device_acc": 0.525009846396219,
+            "raw_known_acc_after_enroll": 0.502177068214804,
+            "per_device": {
+              "1c:fe:2b:98:16:dd": {
+                "acc": 0.6451421800947867,
+                "top_confused_with": "ac:f1:08:4e:00:82 (LG SMART TV BT)",
+                "top_confused_frac": 0.25770142180094785
+              },
+              "84:f3:eb:0d:7f:2e": {
+                "acc": 0.254416961130742,
+                "top_confused_with": "50:02:91:c9:4b:b5 (dec_8_sentry)",
+                "top_confused_frac": 0.7455830388692579
+              },
+              "70:ee:50:6b:a8:1a": {
+                "acc": 0.13556338028169015,
+                "top_confused_with": "9c:8e:cd:1d:ab:9f (AMCREST WIFI CAMERA BT)",
+                "top_confused_frac": 0.27816901408450706
+              }
+            }
+          },
+          "12": {
+            "minutes": 1.0,
+            "new_device_acc": 0.3665212217374058,
+            "known_acc_after_enroll": 0.8621190130624092,
+            "n_new_eval_windows": 2521,
+            "raw_new_device_acc": 0.4617215390717969,
+            "raw_known_acc_after_enroll": 0.4811320754716981,
+            "per_device": {
+              "1c:fe:2b:98:16:dd": {
+                "acc": 0.4114149821640904,
+                "top_confused_with": "ac:f1:08:4e:00:82 (LG SMART TV BT)",
+                "top_confused_frac": 0.49108204518430437
+              },
+              "84:f3:eb:0d:7f:2e": {
+                "acc": 0.30324909747292417,
+                "top_confused_with": "50:02:91:c9:4b:b5 (dec_8_sentry)",
+                "top_confused_frac": 0.6967509025270758
+              },
+              "70:ee:50:6b:a8:1a": {
+                "acc": 0.26334519572953735,
+                "top_confused_with": "9c:8e:cd:1d:ab:9f (AMCREST WIFI CAMERA BT)",
+                "top_confused_frac": 0.2793594306049822
+              }
+            }
+          },
+          "24": {
+            "minutes": 2.0,
+            "new_device_acc": 0.4398390342052314,
+            "known_acc_after_enroll": 0.8207547169811321,
+            "n_new_eval_windows": 2485,
+            "raw_new_device_acc": 0.5251509054325956,
+            "raw_known_acc_after_enroll": 0.4259796806966618,
+            "per_device": {
+              "1c:fe:2b:98:16:dd": {
+                "acc": 0.481437125748503,
+                "top_confused_with": "ac:f1:08:4e:00:82 (LG SMART TV BT)",
+                "top_confused_frac": 0.4251497005988024
+              },
+              "84:f3:eb:0d:7f:2e": {
+                "acc": 0.32452830188679244,
+                "top_confused_with": "50:02:91:c9:4b:b5 (dec_8_sentry)",
+                "top_confused_frac": 0.6754716981132075
+              },
+              "70:ee:50:6b:a8:1a": {
+                "acc": 0.3690909090909091,
+                "top_confused_with": "9c:8e:cd:1d:ab:9f (AMCREST WIFI CAMERA BT)",
+                "top_confused_frac": 0.18
+              }
+            }
+          },
+          "60": {
+            "minutes": 5.0,
+            "new_device_acc": 0.49011358855700465,
+            "known_acc_after_enroll": 0.8134978229317852,
+            "n_new_eval_windows": 2377,
+            "raw_new_device_acc": 0.5283971392511569,
+            "raw_known_acc_after_enroll": 0.42380261248185774,
+            "per_device": {
+              "1c:fe:2b:98:16:dd": {
+                "acc": 0.5238678090575275,
+                "top_confused_with": "ac:f1:08:4e:00:82 (LG SMART TV BT)",
+                "top_confused_frac": 0.38310893512851896
+              },
+              "84:f3:eb:0d:7f:2e": {
+                "acc": 0.5327510917030568,
+                "top_confused_with": "50:02:91:c9:4b:b5 (dec_8_sentry)",
+                "top_confused_frac": 0.4672489082969432
+              },
+              "70:ee:50:6b:a8:1a": {
+                "acc": 0.3638132295719844,
+                "top_confused_with": "9c:8e:cd:1d:ab:9f (AMCREST WIFI CAMERA BT)",
+                "top_confused_frac": 0.17704280155642024
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "step4": {
+        "mahalanobis": {
+          "auroc": 0.8605485758345428,
+          "p95_thr_detect": 0.4890625,
+          "p95_thr_known_reject": 0.0602322206095791,
+          "loo_thr_detect": 0.521254269620352,
+          "loo_thr_known_reject": 0.1598935655539429,
+          "loo_thr_detect_per_device": {
+            "1c:fe:2b:98:16:dd": 0.5882005899705015,
+            "84:f3:eb:0d:7f:2e": 0.010344827586206896,
+            "70:ee:50:6b:a8:1a": 0.9652173913043478
+          }
+        },
+        "energy_embedding": {
+          "auroc": 0.8413525319756894,
+          "p95_thr_detect": 0.396484375,
+          "p95_thr_known_reject": 0.055152394775036286,
+          "loo_thr_detect": 0.5345819420673145,
+          "loo_thr_known_reject": 0.13328495403967103,
+          "loo_thr_detect_per_device": {
+            "1c:fe:2b:98:16:dd": 0.6837758112094395,
+            "84:f3:eb:0d:7f:2e": 0.0034482758620689655,
+            "70:ee:50:6b:a8:1a": 0.9165217391304348
+          }
+        },
+        "lgbm_maxprob": {
+          "auroc": 0.8788458703737301,
+          "p95_thr_detect": 0.45859375,
+          "p95_thr_known_reject": 0.05587808417997097,
+          "loo_thr_detect": 0.6016456078745288,
+          "loo_thr_known_reject": 0.16037735849056603,
+          "loo_thr_detect_per_device": {
+            "1c:fe:2b:98:16:dd": 0.8206489675516224,
+            "84:f3:eb:0d:7f:2e": 0.006896551724137931,
+            "70:ee:50:6b:a8:1a": 0.9773913043478261
+          }
+        },
+        "lgbm_energy": {
+          "auroc": 0.8782545468976778,
+          "p95_thr_detect": 0.57890625,
+          "p95_thr_known_reject": 0.055152394775036286,
+          "loo_thr_detect": 0.5820805526440319,
+          "loo_thr_known_reject": 0.15965166908563136,
+          "loo_thr_detect_per_device": {
+            "1c:fe:2b:98:16:dd": 0.8106194690265487,
+            "84:f3:eb:0d:7f:2e": 0.0034482758620689655,
+            "70:ee:50:6b:a8:1a": 0.9321739130434783
+          }
+        }
+      },
+      "step5": {
+        "known_acc_12way": 0.9027576197387518,
+        "by_enroll_windows": {
+          "6": {
+            "minutes": 0.5,
+            "new_device_acc": 0.43521071287908625,
+            "known_acc_after_enroll": 0.7830188679245284,
+            "n_new_eval_windows": 2539,
+            "raw_new_device_acc": 0.525009846396219,
+            "raw_known_acc_after_enroll": 0.502177068214804,
+            "per_device": {
+              "1c:fe:2b:98:16:dd": {
+                "acc": 0.5509478672985783,
+                "top_confused_with": "ac:f1:08:4e:00:82 (LG SMART TV BT)",
+                "top_confused_frac": 0.36255924170616116
+              },
+              "84:f3:eb:0d:7f:2e": {
+                "acc": 0.44876325088339225,
+                "top_confused_with": "50:02:91:c9:4b:b5 (dec_8_sentry)",
+                "top_confused_frac": 0.5512367491166078
+              },
+              "70:ee:50:6b:a8:1a": {
+                "acc": 0.08450704225352113,
+                "top_confused_with": "9c:8e:cd:1d:ab:9f (AMCREST WIFI CAMERA BT)",
+                "top_confused_frac": 0.2975352112676056
+              }
+            }
+          },
+          "12": {
+            "minutes": 1.0,
+            "new_device_acc": 0.5057516858389528,
+            "known_acc_after_enroll": 0.8388969521044993,
+            "n_new_eval_windows": 2521,
+            "raw_new_device_acc": 0.4617215390717969,
+            "raw_known_acc_after_enroll": 0.4811320754716981,
+            "per_device": {
+              "1c:fe:2b:98:16:dd": {
+                "acc": 0.570154577883472,
+                "top_confused_with": "ac:f1:08:4e:00:82 (LG SMART TV BT)",
+                "top_confused_frac": 0.3329369797859691
+              },
+              "84:f3:eb:0d:7f:2e": {
+                "acc": 0.4620938628158845,
+                "top_confused_with": "50:02:91:c9:4b:b5 (dec_8_sentry)",
+                "top_confused_frac": 0.5379061371841155
+              },
+              "70:ee:50:6b:a8:1a": {
+                "acc": 0.33451957295373663,
+                "top_confused_with": "9c:8e:cd:1d:ab:9f (AMCREST WIFI CAMERA BT)",
+                "top_confused_frac": 0.30604982206405695
+              }
+            }
+          },
+          "24": {
+            "minutes": 2.0,
+            "new_device_acc": 0.5167002012072435,
+            "known_acc_after_enroll": 0.7844702467343977,
+            "n_new_eval_windows": 2485,
+            "raw_new_device_acc": 0.5251509054325956,
+            "raw_known_acc_after_enroll": 0.4259796806966618,
+            "per_device": {
+              "1c:fe:2b:98:16:dd": {
+                "acc": 0.5856287425149701,
+                "top_confused_with": "ac:f1:08:4e:00:82 (LG SMART TV BT)",
+                "top_confused_frac": 0.31077844311377245
+              },
+              "84:f3:eb:0d:7f:2e": {
+                "acc": 0.49056603773584906,
+                "top_confused_with": "50:02:91:c9:4b:b5 (dec_8_sentry)",
+                "top_confused_frac": 0.5094339622641509
+              },
+              "70:ee:50:6b:a8:1a": {
+                "acc": 0.32,
+                "top_confused_with": "9c:8e:cd:1d:ab:9f (AMCREST WIFI CAMERA BT)",
+                "top_confused_frac": 0.30363636363636365
+              }
+            }
+          },
+          "60": {
+            "minutes": 5.0,
+            "new_device_acc": 0.5300799326882625,
+            "known_acc_after_enroll": 0.7801161103047896,
+            "n_new_eval_windows": 2377,
+            "raw_new_device_acc": 0.5283971392511569,
+            "raw_known_acc_after_enroll": 0.42380261248185774,
+            "per_device": {
+              "1c:fe:2b:98:16:dd": {
+                "acc": 0.6101591187270502,
+                "top_confused_with": "ac:f1:08:4e:00:82 (LG SMART TV BT)",
+                "top_confused_frac": 0.2864137086903305
+              },
+              "84:f3:eb:0d:7f:2e": {
+                "acc": 0.43231441048034935,
+                "top_confused_with": "50:02:91:c9:4b:b5 (dec_8_sentry)",
+                "top_confused_frac": 0.5676855895196506
+              },
+              "70:ee:50:6b:a8:1a": {
+                "acc": 0.31906614785992216,
+                "top_confused_with": "9c:8e:cd:1d:ab:9f (AMCREST WIFI CAMERA BT)",
+                "top_confused_frac": 0.30739299610894943
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}
